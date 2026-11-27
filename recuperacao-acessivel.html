@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Missão Web — Atividade de Recuperação</title>
+  <style>
+    @page { size: A4; margin: 1.6cm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #172238; font: 14pt/1.55 Arial, sans-serif; }
+    header { text-align: center; padding: 12px; border: 2px solid #315f9d; border-radius: 14px; background: #eef5ff; }
+    h1 { margin: 0; color: #214d87; font-size: 23pt; }
+    header p { margin: 4px 0 0; }
+    .dados { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 18px 0; }
+    .linha { min-height: 30px; border-bottom: 1px solid #333; }
+    .combinado { border-left: 5px solid #e4a632; background: #fff8e8; padding: 10px 14px; margin: 14px 0; }
+    article { border: 2px solid #cbd8e8; border-radius: 14px; padding: 14px 17px; margin: 16px 0; break-inside: avoid; }
+    h2 { margin: 0 0 8px; color: #214d87; font-size: 17pt; }
+    p { margin: 7px 0; }
+    .passo { font-weight: bold; color: #214d87; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f2f4f7; border: 1px solid #abb5c2; border-radius: 7px; padding: 10px; margin: 8px 0; font: 12pt/1.45 Consolas, monospace; }
+    .opcoes { margin: 5px 0 8px; }
+    .opcoes p { margin: 4px 0; }
+    .resposta { min-height: 38px; border-bottom: 1px solid #667085; margin: 6px 0; }
+    .resposta.alta { min-height: 55px; }
+    .caixa { background: #f7faff; padding: 8px 11px; border-radius: 8px; margin: 8px 0; }
+    .fim { text-align: center; margin-top: 14px; font-weight: bold; }
+    @media print { body { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Missão Web: página em construção!</h1>
+    <p>Atividade de recuperação · Programação para Web · 1º ano</p>
+  </header>
+
+  <div class="dados">
+    <div class="linha">Nome:</div>
+    <div class="linha">Turma:</div>
+  </div>
+
+  <div class="combinado"><strong>Como fazer:</strong> leia uma etapa de cada vez. Você pode consultar a internet, pedir que o professor leia o enunciado e responder com palavras curtas. Faça uma pausa se precisar.</div>
+
+  <article>
+    <h2>1. Detetive das cores 🎨</h2>
+    <p>O clube da escola está criando uma página para divulgar uma feira. Leia os dois cartões de código.</p>
+    <pre><strong>HTML — conteúdo da página</strong>
+&lt;h1&gt;Feira de Ciências&lt;/h1&gt;
+&lt;p&gt;Visite nossa feira na sexta-feira!&lt;/p&gt;</pre>
+    <pre><strong>CSS — aparência da página</strong>
+h1 { color: blue; }
+p { background-color: lightyellow; }</pre>
+    <p class="passo">Marque uma resposta:</p>
+    <div class="opcoes">
+      <p>☐ O título “Feira de Ciências” fica azul e o parágrafo ganha fundo amarelo-claro.</p>
+      <p>☐ O título ganha fundo azul e o parágrafo fica amarelo.</p>
+      <p>☐ A página mostra uma imagem azul e um link amarelo.</p>
+    </div>
+    <p>Se quiser, pesquise na internet uma cor que combine com uma feira de ciências. Qual cor você escolheria para o título?</p>
+    <div class="resposta"></div>
+  </article>
+
+  <article>
+    <h2>2. Repórter de um lugar interessante 🔎</h2>
+    <p>Escolha um lugar que você gostaria de conhecer. Pode ser um ponto turístico da sua cidade, um parque ou um museu.</p>
+    <div class="caixa"><strong>Passo 1:</strong> pesquise o nome do lugar na internet. Escreva o nome escolhido.</div>
+    <div class="resposta"></div>
+    <div class="caixa"><strong>Passo 2:</strong> imagine que este é o código da página. Complete com o nome do lugar escolhido.</div>
+    <pre>&lt;h1&gt;____________________________&lt;/h1&gt;
+&lt;a href="detalhes.html"&gt;Saiba mais&lt;/a&gt;</pre>
+    <p><strong>Passo 3:</strong> o que acontece quando alguém clica em “Saiba mais”?</p>
+    <div class="opcoes">
+      <p>☐ Abre a página chamada <strong>detalhes.html</strong>.</p>
+      <p>☐ Muda a cor do título.</p>
+      <p>☐ Mostra uma fotografia automaticamente.</p>
+    </div>
+    <p><strong>Passo 4 (opcional):</strong> procure uma imagem do lugar. Qual parte do código indica o arquivo da imagem?</p>
+    <div class="opcoes">
+      <p>☐ <code>src</code> &nbsp;&nbsp; ☐ <code>color</code> &nbsp;&nbsp; ☐ <code>font-family</code></p>
+    </div>
+  </article>
+
+  <p class="fim">Missão concluída! Revise suas respostas com calma. ⭐</p>
+</body>
+</html>
